@@ -138,7 +138,7 @@ SCS評価制度は、経済産業省とIPAの「サプライチェーン強化�
 ### デスクトップ版の問い合わせ先
 
 - 問い合わせフォーム（購入と導入の相談）: https://docs.google.com/forms/d/e/1FAIpQLSc7I31wKSG7hJ2by9jtXwn8wI_SEJPXS8Bd3yZq8unmYmqTaw/viewform?usp=send_form
-- 製品ページ: https://clickan.click/leto-safecrew （公開準備中です。公開までは https://clickan.click/lp/safeterm をご覧ください）
+- 製品ページ: https://clickan.click/leto-safecrew
 
 ## ライセンス
 

@@ -2,7 +2,7 @@
 
 > 会社のセキュリティを点検するための、AIエージェント（Claude Code・codex・Gemini CLI）用のskill集。株式会社Clickanが、Macのセキュリティ点検アプリ「Leto SafeCrew」（旧名 SafeTerm）の監査skillの一部を、単体で動く形にして公開している。ライセンスはApache-2.0。
 
-- 製品ページ: https://clickan.click/leto-safecrew （公開準備中。公開までは https://clickan.click/lp/safeterm ）
+- 製品ページ: https://clickan.click/leto-safecrew
 - 運営: 株式会社Clickan https://clickan.click
 - デスクトップ版（Leto SafeCrew）の購入と導入の問い合わせ先: https://docs.google.com/forms/d/e/1FAIpQLSc7I31wKSG7hJ2by9jtXwn8wI_SEJPXS8Bd3yZq8unmYmqTaw/viewform?usp=send_form
 
