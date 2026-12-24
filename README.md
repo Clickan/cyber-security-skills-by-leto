@@ -4,6 +4,8 @@
 
 Macのセキュリティ点検アプリ[Leto SafeCrew](https://clickan.click/lp/safeterm)（旧名 SafeTerm）を作っている[株式会社Clickan](https://clickan.click)が、アプリの監査skillの一部を、単体で動く形に書き直して公開しています。
 
+デスクトップ版（Leto SafeCrew）の購入と導入の相談は、[問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSc7I31wKSG7hJ2by9jtXwn8wI_SEJPXS8Bd3yZq8unmYmqTaw/viewform?usp=send_form)から受け付けています。
+
 [English](#english)
 
 ## 入っているskill
@@ -131,7 +133,12 @@ SCS評価制度は、経済産業省とIPAの「サプライチェーン強化�
 
 ## アプリとの違い
 
-[Leto SafeCrew](https://clickan.click/lp/safeterm)は、これらの点検を、1つのMacアプリの画面から選んで行えるようにしたものです。定期的な診断、Webサイトのペネトレーションテスト、指摘の一覧と修正も行えます。購入と導入の相談は[製品ページ](https://clickan.click/lp/safeterm)から受け付けています。
+[Leto SafeCrew](https://clickan.click/lp/safeterm)は、これらの点検を、1つのMacアプリの画面から選んで行えるようにしたものです。定期的な診断、Webサイトのペネトレーションテスト、指摘の一覧と修正も行えます。
+
+### デスクトップ版の問い合わせ先
+
+- 問い合わせフォーム（購入と導入の相談）: https://docs.google.com/forms/d/e/1FAIpQLSc7I31wKSG7hJ2by9jtXwn8wI_SEJPXS8Bd3yZq8unmYmqTaw/viewform?usp=send_form
+- 製品ページ: https://clickan.click/leto-safecrew （公開準備中です。公開までは https://clickan.click/lp/safeterm をご覧ください）
 
 ## ライセンス
 
@@ -152,3 +159,5 @@ Security audit skills for AI agents such as Claude Code and codex, written for c
 They work with Claude Code, codex and Gemini CLI, and can be installed with [APM](https://github.com/microsoft/apm). [docs/tools](docs/tools/README.md) explains which external tools are used, why and how (in Japanese).
 
 The skills reply in Japanese. Licensed under the [Apache License 2.0](LICENSE). Third-party material keeps its own terms, listed in [NOTICE](NOTICE).
+
+To ask about buying or deploying the desktop app, use the [contact form](https://docs.google.com/forms/d/e/1FAIpQLSc7I31wKSG7hJ2by9jtXwn8wI_SEJPXS8Bd3yZq8unmYmqTaw/viewform?usp=send_form) (in Japanese).
