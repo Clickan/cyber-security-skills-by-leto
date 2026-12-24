@@ -2,9 +2,9 @@
 
 会社のセキュリティを点検するための、AIエージェント用のskill集です。Claude Codeやcodexに入れて、ふだんの言葉で頼むと使えます。
 
-Macのセキュリティ点検アプリ[Leto SafeCrew](https://clickan.click/lp/safeterm)（旧名 SafeTerm）を作っている[株式会社Clickan](https://clickan.click)が、アプリの監査skillの一部を、単体で動く形に書き直して公開しています。
+中小企業・スタートアップ向けのセキュリティAIアプリ[Leto SafeCrew](https://clickan.click/leto-safecrew)を作っている[株式会社Clickan](https://clickan.click)が、アプリの監査skillの一部を、単体で動く形に書き直して公開しています。
 
-デスクトップ版（Leto SafeCrew）の購入と導入の相談は、[問い合わせフォーム](https://docs.google.com/forms/d/e/1FAIpQLSc7I31wKSG7hJ2by9jtXwn8wI_SEJPXS8Bd3yZq8unmYmqTaw/viewform?usp=send_form)から受け付けています。
+アプリ（Leto SafeCrew）の購入と導入の相談は、[問い合わせフォーム](https://clickan.click/leto-safecrew/contact)から受け付けています。
 
 [English](#english)
 
@@ -133,11 +133,11 @@ SCS評価制度は、経済産業省とIPAの「サプライチェーン強化�
 
 ## アプリとの違い
 
-[Leto SafeCrew](https://clickan.click/lp/safeterm)は、これらの点検を、1つのMacアプリの画面から選んで行えるようにしたものです。定期的な診断、Webサイトのペネトレーションテスト、指摘の一覧と修正も行えます。
+[Leto SafeCrew](https://clickan.click/leto-safecrew)は、これらの点検を、AIに話しかけるだけで1つのアプリから行えるようにしたものです。定期的な診断、Webサイトのペネトレーションテスト、指摘の一覧と修正も行えます。
 
-### デスクトップ版の問い合わせ先
+### アプリの問い合わせ先
 
-- 問い合わせフォーム（購入と導入の相談）: https://docs.google.com/forms/d/e/1FAIpQLSc7I31wKSG7hJ2by9jtXwn8wI_SEJPXS8Bd3yZq8unmYmqTaw/viewform?usp=send_form
+- 問い合わせフォーム（購入と導入の相談）: https://clickan.click/leto-safecrew/contact
 - 製品ページ: https://clickan.click/leto-safecrew
 
 ## ライセンス
@@ -148,7 +148,7 @@ SCS評価制度は、経済産業省とIPAの「サプライチェーン強化�
 
 ## English
 
-Security audit skills for AI agents such as Claude Code and codex, written for companies in Japan. They are standalone versions of skills used in [Leto SafeCrew](https://clickan.click/lp/safeterm), a security audit app for macOS made by [Clickan Inc.](https://clickan.click)
+Security audit skills for AI agents such as Claude Code and codex, written for companies in Japan. They are standalone versions of skills used in [Leto SafeCrew](https://clickan.click/leto-safecrew), a security AI app for small companies and startups made by [Clickan Inc.](https://clickan.click)
 
 - **Organization**: self-check against the ★3 and ★4 criteria of Japan's SCS evaluation scheme (METI / IPA), security questionnaires, incident response procedures, backups
 - **Code**: vulnerability review, OWASP Top 10:2025 and LLM Top 10 2026, dependencies and IaC with Trivy
@@ -160,4 +160,4 @@ They work with Claude Code, codex and Gemini CLI, and can be installed with [APM
 
 The skills reply in Japanese. Licensed under the [Apache License 2.0](LICENSE). Third-party material keeps its own terms, listed in [NOTICE](NOTICE).
 
-To ask about buying or deploying the desktop app, use the [contact form](https://docs.google.com/forms/d/e/1FAIpQLSc7I31wKSG7hJ2by9jtXwn8wI_SEJPXS8Bd3yZq8unmYmqTaw/viewform?usp=send_form) (in Japanese).
+To ask about buying or deploying the app, use the [contact form](https://clickan.click/leto-safecrew/contact) (in Japanese).

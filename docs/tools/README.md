@@ -59,4 +59,4 @@
 
 ツールとサービスの名前は、それぞれの権利者の商標です。このskill集は各社から独立して作っており、各社の公認や提携を示すものではありません。
 
-これらをまとめて動かすMacアプリが[Leto SafeCrew](https://clickan.click/lp/safeterm)です。
+これらをまとめて、AIに話しかけるだけで動かせるアプリが[Leto SafeCrew](https://clickan.click/leto-safecrew)です。
