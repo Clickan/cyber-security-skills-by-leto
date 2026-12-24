@@ -1,0 +1,13 @@
+# Lynis 3.1.7で通信を行うことが分かっているテストと更新確認を止める。
+skip-upgrade-test=yes
+refresh-repositories=no
+skip-test=NETW-2704
+skip-test=NETW-2705
+skip-test=PKGS-7303
+skip-test=PKGS-7322
+skip-test=PKGS-7330
+skip-test=PKGS-7352
+skip-test=PKGS-7392
+skip-test=PKGS-7393
+skip-test=PKGS-7394
+skip-test=PKGS-7395

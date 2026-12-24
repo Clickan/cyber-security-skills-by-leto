@@ -1,0 +1,49 @@
+Cyber Security Skills by Leto
+Copyright 2026 Clickan Inc. (株式会社Clickan)
+
+This product includes skills developed by Clickan Inc. for Leto SafeCrew,
+a security audit desktop app for macOS.
+https://clickan.click/lp/safeterm
+
+"Leto SafeCrew" and "Clickan" are names of Clickan Inc. The Apache License 2.0
+does not grant permission to use them, except to describe the origin of this work.
+
+----------------------------------------------------------------------
+Third-party material
+----------------------------------------------------------------------
+
+The following material keeps its own terms and is not relicensed under the
+Apache License 2.0.
+
+1. YARA rules in skills/agent-config-audit/yara/ and skills/pc-watch/yara/
+   agentic-attack-detections v2.11.1
+   https://github.com/ThreatDefence/agentic-attack-detections
+   Copyright (c) 2026 ThreatDefence Pty Ltd and contributors
+   MIT License. See the LICENSE file in each directory
+
+2. skills/security-code-review/SKILL.md
+   Modified by Clickan Inc. from claude-code-security-review
+   https://github.com/anthropics/claude-code-security-review
+   Copyright (c) 2025 Anthropic
+   MIT License. See skills/security-code-review/LICENSE
+
+3. SCS evaluation criteria referenced in skills/governance-check/
+   独立行政法人情報処理推進機構（IPA）
+   「サプライチェーン強化に向けたセキュリティ対策評価制度 ★3・★4 要求事項・評価基準」
+   （SCS-400）Ver.1.1、2026-10-28
+   https://www.ipa.go.jp/security/scs/requirements-criteria.html
+   The requirement numbers and names follow the source. The check points are
+   paraphrased by Clickan Inc. The copyright of the source belongs to IPA.
+
+4. OWASP material referenced in skills/owasp-source-audit/ and
+   skills/agent-config-audit/
+   OWASP Top 10:2025, OWASP Top 10 for LLM Applications 2026,
+   OWASP Top 10 for Agentic Applications 2026
+   https://owasp.org/  https://genai.owasp.org/
+   Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+   Item names are used for reference. The descriptions are original wording by
+   Clickan Inc. and do not quote the source.
+
+External tools such as Trivy, Lynis, ClamAV, gitleaks and the cloud and SaaS CLIs
+are not included in this repository. They are the products of their respective
+owners and are distributed under their own licenses.

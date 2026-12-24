@@ -1,0 +1,2 @@
+{{range .}}secret	{{ regexReplaceAll "[[:cntrl:]]" .File "?" }}:{{.StartLine}}	rule={{ regexReplaceAll "[[:cntrl:]]" .RuleID "?" }}
+{{end}}

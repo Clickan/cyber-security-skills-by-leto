@@ -1,0 +1,5 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+paths = ['''local-env-audit\.[A-Za-z0-9]+/target/(.*/)?(Library|node_modules|\.Trash|\.cache|\.npm|\.pnpm-store|\.git)/''']

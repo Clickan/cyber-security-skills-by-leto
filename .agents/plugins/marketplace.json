@@ -1,0 +1,20 @@
+{
+  "name": "leto",
+  "interface": {
+    "displayName": "Cyber Security Skills by Leto"
+  },
+  "plugins": [
+    {
+      "name": "cyber-security-skills-by-leto",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Security"
+    }
+  ]
+}

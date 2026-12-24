@@ -1,0 +1,2 @@
+Agentic attack detections 2.11.1
+https://github.com/ThreatDefence/agentic-attack-detections

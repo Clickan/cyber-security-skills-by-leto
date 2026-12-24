@@ -1,0 +1,9 @@
+{
+  "name": "cyber-security-skills-by-leto",
+  "version": "1.0.0",
+  "description": "日本の会社のためのセキュリティ点検skill集。SCS評価制度の自己点検、クラウド・SaaS・コード・PC・メール・AIエージェント設定の監査。",
+  "license": "Apache-2.0",
+  "homepage": "https://clickan.click/lp/safeterm",
+  "repository": "https://github.com/Clickan/cyber-security-skills-by-leto",
+  "skills": "./skills/"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "leto",
+  "owner": { "name": "Clickan Inc.", "url": "https://clickan.click" },
+  "plugins": [
+    {
+      "name": "cyber-security-skills-by-leto",
+      "source": "./",
+      "description": "日本の会社のためのセキュリティ点検skill集（SCS評価制度・メールのなりすまし対策・OWASP・AIエージェント設定・チェックシート・インシデント対応）"
+    }
+  ]
+}
